@@ -1,0 +1,6 @@
+{
+  "name": "Gül Bahçesi Öğretmen Portalı",
+  "description": "Gül Bahçesi öğretmenleri için yapay zeka destekli zümre, materyal, istişare ve program yönetim portalı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
